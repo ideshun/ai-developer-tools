@@ -21,7 +21,6 @@
 | 项目 | 简介 |
 | --- | --- |
 | [AgentCue](https://github.com/ideshun/AgentCue) | 本地优先的 AI 编码任务监控桌面应用，集中查看多个编码工具的任务状态，并在需要确认或任务完成时提醒。 |
-| [WorkBuddy2API Panel](https://github.com/ideshun/workbuddy2api-panel) | 将腾讯 CodeBuddy 账号接入 OpenAI 兼容 API 的多账号网关，附带 Web 管理面板。 |
 
 ---
 
